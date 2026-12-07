@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio homepage of Akhil, a 2nd-year engineering student pursuing a career in IT with skills in Git & GitHub, Java, C, and Data Structures & Algorithms (DSA)."
+  />
+  <title>Akhil | Engineering Student &amp; Aspiring IT Professional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Responsive CSS-Only Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Akhil Portfolio Home">Akhil</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            2nd Year Engineering Student &bull; Open to IT Opportunities
+          </p>
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Akhil</span>.<br />
+            Building solid foundations for a career in IT.
+          </h1>
+          <p class="hero-subtitle">
+            I am a second-year engineering student passionate about software development,
+            clean logic, and collaborative workflows. Currently sharpening my core technical
+            skills in <strong>Java</strong>, <strong>C</strong>, <strong>DSA</strong>, and
+            <strong>Git &amp; GitHub</strong> to solve real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#skills" class="btn btn-secondary">View Technical Skills</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Core Focus Areas">
+            <li>
+              <span class="highlight-value">2nd Year</span>
+              <span class="highlight-label">Engineering Student</span>
+            </li>
+            <li>
+              <span class="highlight-value">4 Core Skills</span>
+              <span class="highlight-label">Git, Java, C &amp; DSA</span>
+            </li>
+            <li>
+              <span class="highlight-value">IT Career</span>
+              <span class="highlight-label">Software &amp; Systems Focus</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Developer Profile Code Card -->
+        <aside class="hero-card" aria-label="Developer Profile Summary">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="window-title">AkhilProfile.java</span>
+            </div>
+            <pre class="code-block"><code><span class="kw">public class</span> <span class="cls">AkhilProfile</span> {
+  <span class="kw">String</span> name = <span class="str">"Akhil"</span>;
+  <span class="kw">String</span> year = <span class="str">"2nd Year Engineering"</span>;
+  <span class="kw">String</span> goal = <span class="str">"Career in Information Technology"</span>;
+
+  <span class="kw">String[]</span> coreSkills = {
+    <span class="str">"Git &amp; GitHub"</span>,
+    <span class="str">"Java"</span>,
+    <span class="str">"C"</span>,
+    <span class="str">"Data Structures &amp; Algorithms"</span>
+  };
+
+  <span class="kw">boolean</span> readyToLearn = <span class="bool">true</span>;
+}</code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">About Me</p>
+          <h2 class="section-title">Curious mind, structured problem solver.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              As a 2nd-year engineering student, I believe that a strong career in the IT industry
+              starts with mastering the fundamentals. Rather than rushing past the basics, I focus
+              on understanding how memory works in <strong>C</strong>, how scalable applications are
+              structured using object-oriented principles in <strong>Java</strong>, and how
+              efficient algorithms power modern software.
+            </p>
+            <p>
+              Alongside writing code, I use <strong>Git &amp; GitHub</strong> to track changes,
+              manage branches, and collaborate cleanly—habits I look forward to bringing into
+              internships, workshops, and software engineering teams.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="pillar-card">
+              <h3>Clean Logic</h3>
+              <p>Breaking complex requirements down into modular, readable, and testable steps.</p>
+            </article>
+            <article class="pillar-card">
+              <h3>Version Control First</h3>
+              <p>Practicing structured commits, branching, and pull requests via Git &amp; GitHub.</p>
+            </article>
+            <article class="pillar-card">
+              <h3>Continuous Growth</h3>
+              <p>Practicing Data Structures &amp; Algorithms regularly to sharpen analytical thinking.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Technical Arsenal</p>
+          <h2 class="section-title">Core Skills</h2>
+          <p class="section-description">
+            The foundational tools and programming disciplines I work with as I prepare for IT roles.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill 1: Git & GitHub -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3" />
+                <circle cx="18" cy="6" r="3" />
+                <circle cx="6" cy="18" r="3" />
+                <path d="M6 9v6" />
+                <path d="M18 9a9 9 0 0 1-9 9" />
+              </svg>
+            </div>
+            <div class="skill-header">
+              <h3>Git &amp; GitHub</h3>
+              <span class="skill-tag">Version Control</span>
+            </div>
+            <p class="skill-desc">
+              Managing source code history, collaborating across branches, resolving merge conflicts,
+              and maintaining well-documented repositories.
+            </p>
+            <ul class="skill-topics">
+              <li>Branching &amp; Merging</li>
+              <li>Pull Requests</li>
+              <li>Commit Hygiene</li>
+              <li>Remote Workflows</li>
+            </ul>
+          </article>
+
+          <!-- Skill 2: Java -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+                <line x1="6" y1="2" x2="6" y2="4" />
+                <line x1="10" y1="2" x2="10" y2="4" />
+                <line x1="14" y1="2" x2="14" y2="4" />
+              </svg>
+            </div>
+            <div class="skill-header">
+              <h3>Java</h3>
+              <span class="skill-tag">OOP &amp; Backend</span>
+            </div>
+            <p class="skill-desc">
+              Building structured, object-oriented programs with clean class hierarchies,
+              collections, exception handling, and reusable modules.
+            </p>
+            <ul class="skill-topics">
+              <li>OOP Principles</li>
+              <li>Collections Framework</li>
+              <li>Exception Handling</li>
+              <li>File Handling</li>
+            </ul>
+          </article>
+
+          <!-- Skill 3: C -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <path d="M15 9.5a4 4 0 1 0 0 5" />
+              </svg>
+            </div>
+            <div class="skill-header">
+              <h3>C Programming</h3>
+              <span class="skill-tag">Systems Core</span>
+            </div>
+            <p class="skill-desc">
+              Understanding low-level computation, memory allocation, pointers, and structured
+              programming close to the hardware.
+            </p>
+            <ul class="skill-topics">
+              <li>Pointers &amp; Arrays</li>
+              <li>Dynamic Memory</li>
+              <li>Structs &amp; Unions</li>
+              <li>File I/O</li>
+            </ul>
+          </article>
+
+          <!-- Skill 4: DSA -->
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="2.5" />
+                <circle cx="6" cy="17" r="2.5" />
+                <circle cx="18" cy="17" r="2.5" />
+                <path d="M10.5 7 7.2 14.8" />
+                <path d="M13.5 7 16.8 14.8" />
+              </svg>
+            </div>
+            <div class="skill-header">
+              <h3>DSA</h3>
+              <span class="skill-tag">Problem Solving</span>
+            </div>
+            <p class="skill-desc">
+              Analyzing time and space complexity and applying the right data structures and
+              algorithms to write efficient, scalable solutions.
+            </p>
+            <ul class="skill-topics">
+              <li>Linked Lists &amp; Stacks</li>
+              <li>Trees &amp; Recursion</li>
+              <li>Sorting &amp; Searching</li>
+              <li>Big-O Complexity</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Practice &amp; Builds</p>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-description">
+            Hands-on academic and personal builds applying my core skills in real codebases.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">Java &bull; OOP</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub &rarr;
+              </a>
+            </div>
+            <h3>Library Management Console App</h3>
+            <p>
+              Designed an object-oriented system in Java to manage book inventory, member borrowing
+              records, and due-date tracking using Collections and file persistence.
+            </p>
+            <ul class="project-stack">
+              <li>Java</li>
+              <li>OOP</li>
+              <li>Collections</li>
+              <li>Git</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">C &bull; Systems</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub &rarr;
+              </a>
+            </div>
+            <h3>Student Record Manager</h3>
+            <p>
+              Built a fast command-line utility in C using structs, pointers, dynamic memory
+              allocation, and binary file storage for searching and updating student records.
+            </p>
+            <ul class="project-stack">
+              <li>C</li>
+              <li>Pointers</li>
+              <li>Structs</li>
+              <li>File I/O</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-type">DSA &bull; GitHub</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub &rarr;
+              </a>
+            </div>
+            <h3>DSA Problem-Solving Archive</h3>
+            <p>
+              A structured GitHub repository documenting solutions to classic array, linked list,
+              stack, queue, and sorting problems with time and space complexity notes.
+            </p>
+            <ul class="project-stack">
+              <li>DSA</li>
+              <li>Java</li>
+              <li>C</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Career Goal Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Academic Journey</p>
+          <h2 class="section-title">Education &amp; Focus</h2>
+        </div>
+
+        <div class="timeline-card">
+          <div class="timeline-meta">
+            <span class="timeline-badge">2025 &ndash; Present</span>
+            <span class="timeline-stage">2nd Year Undergraduate</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Bachelor of Engineering / Technology</h3>
+            <p class="timeline-org">Engineering Student &bull; IT Career Track</p>
+            <p class="timeline-summary">
+              Building strong engineering fundamentals across programming languages, data structures,
+              and collaborative version control. Actively seeking workshops, open-source starter
+              issues, and entry-level IT internships to turn classroom concepts into production skills.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-content">
+            <p class="section-eyebrow">Get In Touch</p>
+            <h2 class="section-title">Let's connect and build something great.</h2>
+            <p class="contact-text">
+              Whether it's an IT internship opportunity, a collaborative project on GitHub, or
+              technical mentorship, I'd love to hear from you.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:akhil@example.com" class="btn btn-primary">Email Akhil</a>
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              GitHub Profile
+            </a>
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span class="footer-cursive">Akhil</span> &mdash; 2nd Year Engineering Student</p>
+      <p class="footer-copy">Built with semantic HTML5 &amp; CSS3.</p>
+    </div>
+  </footer>
+</body>
+</html>
