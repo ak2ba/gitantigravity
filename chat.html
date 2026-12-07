@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat with Akhil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="chat-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="index.html" class="brand" aria-label="Back to Akhil Portfolio">Akhil</a>
+        <span class="chat-status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Chat Window
+        </span>
+      </div>
+      <a href="index.html" class="btn btn-secondary chat-back-btn">&larr; Back to Portfolio</a>
+    </div>
+  </header>
+
+  <main class="chat-main">
+    <div class="container chat-shell">
+      <section class="chat-window-card" aria-label="Chat with Akhil">
+        <div class="chat-window-header">
+          <div>
+            <h1 class="chat-title">Chat with Akhil</h1>
+            <p class="chat-subtitle">2nd Year Engineering Student &bull; Java, C, DSA, Git &amp; GitHub</p>
+          </div>
+          <span class="skill-tag">Online</span>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+          <article class="chat-message chat-message-incoming">
+            <span class="chat-sender">Akhil</span>
+            <p>
+              Hi there! Thanks for visiting my portfolio. Ask me anything about my coursework,
+              skills in <strong>Git &amp; GitHub</strong>, <strong>Java</strong>, <strong>C</strong>,
+              and <strong>DSA</strong>, or IT internship opportunities.
+            </p>
+          </article>
+        </div>
+
+        <form class="chat-input-bar" id="chat-form">
+          <label for="chat-input" class="sr-only">Write a message</label>
+          <input
+            type="text"
+            id="chat-input"
+            class="chat-input"
+            placeholder="Type your message to Akhil..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const chatForm = document.getElementById("chat-form");
+    const chatInput = document.getElementById("chat-input");
+    const chatMessages = document.getElementById("chat-messages");
+
+    chatForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const text = chatInput.value.trim();
+      if (!text) return;
+
+      const userMsg = document.createElement("article");
+      userMsg.className = "chat-message chat-message-outgoing";
+      const sender = document.createElement("span");
+      sender.className = "chat-sender";
+      sender.textContent = "You";
+      const body = document.createElement("p");
+      body.textContent = text;
+      userMsg.append(sender, body);
+      chatMessages.appendChild(userMsg);
+
+      chatInput.value = "";
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    });
+  </script>
+</body>
+</html>
